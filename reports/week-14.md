@@ -14,16 +14,20 @@ The user can search for research papers on a selected topic. The user can reques
 
 ## Problems Encountered
 
-TODO
+Difficulty implementing reliable tool error handling. Challenges ensuring that the application does not fail when a tool encounters an error. Understanding how to handle invalid or empty user requests within the tool-calling workflow. Ensuring consistent behavior across different user requests and tool executions.
 
 ## Solutions
 
-TODO
+Implemented error handling using try-except blocks in all major tools. Added validation checks for user input before tool execution. Improved the tool-calling workflow by handling unexpected tool selection results. Tested the application with different user requests, including invalid inputs. Verified that the system continues running even when errors occur.
 
 ## What I Learned
 
-TODO
+- I learned how to implement error handling in AI agent tools.
+- I learned how to make tool-calling workflows more reliable.
+- I improved my understanding of exception handling using try-except blocks.
+- I learned how to test AI agents with both valid and invalid user requests.
+- I gained more experience building robust LLM-powered applications.
 
 ## Next Week
 
-TODO
+Improve application reliability and validation. Add additional test cases for tool execution. Improve handling of unexpected user requests. Refine the tool-calling workflow. Continue preparing the project for final testing and evaluation.
