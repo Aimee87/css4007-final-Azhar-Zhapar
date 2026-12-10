@@ -27,16 +27,31 @@ The application includes failure handling for API and tool execution errors.
 
 ## Problems Encountered
 
-TODO
+Difficulty improving application reliability without making the implementation too complex.
+Challenges handling invalid and unexpected user inputs.
+Encountered API rate limit errors during testing.
+Ensuring that the application continues working correctly when tool execution fails.
 
 ## Solutions
 
-TODO
+Improved input validation by adding checks for short user requests.
+Implemented additional failure handling in the search_papers tool.
+Tested the system using valid, invalid, short, and empty requests.
+Verified that the application handles API rate limit errors without crashing.
+Improved application reliability through expanded testing and validation.
 
 ## What I Learned
 
-TODO
+- I learned how to improve the reliability of AI-powered applications.
+- I learned how to handle failures and API errors using try-except blocks.
+- I improved my understanding of validation and error handling.
+- I learned how to test applications using different valid and invalid scenarios.
+- I gained more experience evaluating the robustness of AI agent workflows.
 
 ## Next Week
 
-TODO
+Execute the project test suite.
+Evaluate the results of tool execution and validation tests.
+Identify weaknesses and limitations in the current implementation.
+Improve application reliability based on test results.
+Prepare the project for final evaluation and testing.
