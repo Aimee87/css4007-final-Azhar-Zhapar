@@ -1,0 +1,7 @@
+{"tool": "search_papers", "arguments": {"topic": "machine learning"}, "status": "success"}
+{"tool": "summarize_paper", "arguments": {"title": "Attention Is All You Need"}, "status": "success"}
+{"tool": "search_papers", "arguments": {"topic": ""}, "status": "error"}
+{"tool": "summarize_paper", "arguments": {"title": 123}, "status": "error"}
+{"tool": "unknown_tool", "arguments": {}, "status": "error"}
+{"tool": "search_papers", "arguments": {"topic": "AI"}, "status": "error"}
+{"tool": "search_papers", "arguments": {"topic": "AI"}, "status": "success"}
