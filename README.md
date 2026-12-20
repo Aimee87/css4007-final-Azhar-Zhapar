@@ -1,5 +1,68 @@
-# AI Agents — Final Project
+# AI Research Paper Finder
 
+**Author:** Azhar Zhapar  
+**Course:** CSS 4007 — Artificial Intelligence  
+**Project Level:** C — Intermediate
+
+## Project Overview
+
+AI Research Paper Finder is an AI-powered research assistant
+that helps students and researchers find scientific papers
+and generate summaries based on their abstracts.
+
+The agent uses Google Gemini for intelligent tool selection
+and the arXiv API to retrieve real research papers.
+
+## Main Features
+
+- Search for real research papers by topic.
+- Retrieve up to three papers per search.
+- Display titles, authors, publication years, and source links.
+- Generate summaries based on paper abstracts.
+- Automatically select tools using Gemini.
+- Answer general questions without tools.
+- Validate user input and tool arguments.
+- Handle API errors and record tool execution logs.
+
+## Tools
+
+| Tool | Argument | Description |
+|---|---|---|
+| search_papers | topic (string) | Searches arXiv for up to three research papers by topic. |
+| summarize_paper | title (string) | Retrieves a specific paper's abstract and URL for summarization. |
+
+Both tools use the arXiv API to retrieve real research data.
+
+Gemini selects the appropriate tool based on the user's request.
+The tool results are returned to Gemini to generate the final answer.
+General questions can be answered without calling any tools.
+
+## Architecture
+
+```mermaid
+flowchart TD
+    A[User Request] --> B[Input Validation]
+    B --> C[Gemini LLM]
+    C --> D{Tool Selection}
+    D --> E[search_papers]
+    D --> F[summarize_paper]
+    D --> G[Direct Answer]
+    E --> H[arXiv API]
+    F --> H
+    H --> I[Tool Results]
+    I --> J[Gemini LLM]
+    J --> K[Final Answer]
+    G --> K
+```
+
+The agent validates user input and sends the request to Gemini.
+Gemini selects the appropriate tool when external data is needed.
+The tool retrieves research data from arXiv and returns it to Gemini.
+Gemini generates the final response based on the retrieved information.
+
+
+
+# AI Agents — Final Project
 **CSS 4007 — Artificial Intelligence · Individual project · Your choice of topic**
 
 **Start: 2 November 2026. Final deadline: 22 December 2026, 23:59 (Asia/Oral, UTC+05:00).**
