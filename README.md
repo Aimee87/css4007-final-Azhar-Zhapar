@@ -23,6 +23,7 @@ and the arXiv API to retrieve real research papers.
 - Answer general questions without tools.
 - Validate user input and tool arguments.
 - Handle API errors and record tool execution logs.
+- Generated output validation to check response type, non-empty content, and required source URLs.
 
 ## Tools
 
@@ -113,8 +114,8 @@ The agent was evaluated using 13 test cases.
 
 | Result | Number |
 |---|---:|
-| Total test cases | 13 |
-| Passed | 12 |
+| Total test cases | 14 |
+| Passed | 13 |
 | Partially passed | 1 |
 | Failed | 0 |
 
