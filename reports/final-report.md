@@ -3,9 +3,12 @@
 ## Fork URL and Final Commit Hash
 
 - Repository: https://github.com/Aimee87/css4007-final-Azhar-Zhapar
-- Final Commit Hash: Pending final submission.
+- Project snapshot commit: 6f8091e2971adb379ecfc1cc4a9bfa13d96b2119
 - Final Source Code: week17.ipynb
 - Project Level: C
+
+The final submission commit hash will be provided separately
+after committing this report.
 
 ## Demonstrated Level and Functionality
 
