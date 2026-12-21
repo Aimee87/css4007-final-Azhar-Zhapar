@@ -31,11 +31,12 @@
 | T11 | Gemini API failure | Simulated 429 error | Handle failure without crashing | Error handled successfully | PASS | week16.ipynb |
 | T12 | Server overload | Real Gemini 503 error | Handle API unavailability | Error returned without crashing | PASS | Week 17 execution |
 | T13 | Improved summarization | Summarize Attention Is All You Need | Include summary, URL and abstract notice | All required elements returned | PASS | week17.ipynb |
+| T14 | Output validation | Valid response, empty response, missing URL, invalid type | Accept valid output and reject invalid output | All four checks returned expected results | PASS |
 
 ### Evaluation Summary
 
-- Total test cases: 13
-- Passed: 12
+- Total test cases: 14
+- Passed: 13
 - Partially passed: 1
 - Failed: 0
 - The issue identified in T05 was resolved in T13.
