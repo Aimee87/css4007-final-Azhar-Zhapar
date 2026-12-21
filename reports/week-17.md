@@ -6,11 +6,13 @@
 - Improved the system prompt to include source URLs.
 - Successfully repeated the paper summarization test.
 - Tested the handling of a real 503 API error.
-- Completed the evaluation report with 13 test cases.
+- Completed the evaluation report with 14 test cases.
 - Updated the README with project documentation.
 - Documented the system architecture and usage examples.
 - Prepared the Final Report.
 - Documented the use of Microsoft Copilot and ChatGPT.
+- Implemented generated output validation to check response type, non-empty content, and required source URLs.
+- Successfully tested output validation and repeated end-to-end paper search and summarization tests.
 
 ## Important Commits
 
@@ -33,6 +35,7 @@
 - Handle API errors and unavailable papers.
 - Record tool execution logs.
 - Accept interactive user requests through Jupyter Notebook.
+- Generated output validation for response type, non-empty content, and required source URLs.
 
 ## Problems Encountered
 
