@@ -30,7 +30,8 @@ The implemented functionality includes:
 - User input and tool argument validation.
 - API error handling.
 - Tool execution logging.
-- Evaluation using 13 test cases.
+- Generated output validation.
+- Evaluation using 14 test cases.
 
 ## Setup and Execution
 
@@ -95,6 +96,7 @@ flowchart TD
 - Two separate tools were implemented for paper search and summarization.
 - Search results were limited to three papers to reduce processing time and token usage.
 - Input validation and exception handling were implemented to improve reliability.
+- Output validation was implemented to check response type, non-empty content, and required source URLs.
 - Tool execution logs were added to support evaluation and debugging.
 - The tool execution loop was limited to three rounds.
 - The system prompt was improved to encourage source links and abstract-based summaries.
@@ -102,16 +104,14 @@ flowchart TD
 
 ## Evaluation Results and Limitations
 
-The project was evaluated using 13 test cases covering
-tool selection, paper retrieval, summarization, input
-validation, and error handling.
+The project was evaluated using 14 test cases covering tool selection, paper retrieval, summarization, input validation, output validation, and error handling.
 
 ### Evaluation Results
 
 | Metric | Result |
-|---|---:|
-| Total test cases | 13 |
-| Passed | 12 |
+|---|---|
+| Total test cases | 14 |
+| Passed | 13 |
 | Partially passed | 1 |
 | Failed | 0 |
 | Recorded tool execution logs in Week 16 | 7 |
@@ -122,6 +122,8 @@ and the repeated test in Week 17 was successful.
 
 Both real and simulated API errors were tested.
 
+Output validation was tested successfully. All four validation checks returned the expected results. End-to-end paper search and summarization were also successfully retested.
+
 ### Limitations
 
 - Dependency on Gemini and arXiv API availability.
@@ -129,7 +131,7 @@ Both real and simulated API errors were tested.
 - Maximum of three papers per search.
 - Summaries are based on abstracts rather than full papers.
 - Research papers are retrieved only from arXiv.
-- The LLM may occasionally omit required information.
+- Output validation checks response type, non-empty content, and required URLs, but does not guarantee complete factual accuracy.
 - Tool execution logs are saved manually.
 
 ### Evaluation Evidence
@@ -182,6 +184,7 @@ However, basic reliability mechanisms were implemented:
 
 - User input validation.
 - Tool argument validation.
+- Generated output validation.
 - Unknown tool handling.
 - API exception handling.
 - A maximum of three tool execution rounds.
