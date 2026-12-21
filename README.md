@@ -60,7 +60,84 @@ Gemini selects the appropriate tool when external data is needed.
 The tool retrieves research data from arXiv and returns it to Gemini.
 Gemini generates the final response based on the retrieved information.
 
+## Installation and Setup
 
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Aimee87/css4007-final-Azhar-Zhapar.git
+cd css4007-final-Azhar-Zhapar
+```
+
+### 2. Install dependencies
+
+```bash
+pip install -r requirements.txt
+pip install notebook
+```
+
+### 3. Configure the API key
+
+Open the local `.env.example` file and enter your Gemini API key:
+
+```env
+GEMINI_API_KEY=your_api_key_here
+```
+
+Never upload or commit a real API key to GitHub.
+
+### 4. Run the project
+
+```bash
+jupyter notebook
+```
+
+Open `week17.ipynb`, run the setup and function definition cells,
+then execute the final user input cell.
+
+The test cells can be executed separately.
+
+## Usage Examples
+
+| User Request | Selected Tool | Expected Result |
+|---|---|---|
+| Find research papers about machine learning | search_papers | Up to three research papers with summaries and links |
+| Summarize the paper Attention Is All You Need | summarize_paper | Paper summary based on its abstract and original URL |
+| Hello! What can you do? | No tool | Direct response from Gemini |
+| Empty input | No tool | Input validation error |
+| Summarize a nonexistent paper | summarize_paper | Paper not found message |
+
+## Evaluation Results
+
+The agent was evaluated using 13 test cases.
+
+| Result | Number |
+|---|---:|
+| Total test cases | 13 |
+| Passed | 12 |
+| Partially passed | 1 |
+| Failed | 0 |
+
+The partially passed test was successfully repeated after
+improving the system prompt in Week 17.
+
+### Project Files
+
+- [Final source code](week17.ipynb)
+- [Week 16 source code and tests](week16.ipynb)
+- [Evaluation Report](reports/evaluation-report.md)
+- [Tool Execution Logs](tool_logs.jsonl)
+- [Project Dependencies](requirements.txt)
+- [Final Report](reports/final-report.md)
+
+### Limitations
+
+- Dependency on external API availability.
+- Maximum of three papers per search.
+- Summaries based on abstracts rather than full-text papers.
+- Possible delays due to Gemini API rate limits and server demand.
+
+---
 
 # AI Agents — Final Project
 **CSS 4007 — Artificial Intelligence · Individual project · Your choice of topic**
